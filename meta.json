@@ -1,0 +1,171 @@
+{
+ "id": "w246",
+ "repo": "nenpitsujo",
+ "repository": "https://github.com/boku-kai/nenpitsujo",
+ "title": "拈筆帖",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853098",
+   "title": "拈筆帖",
+   "year": 1886,
+   "source": "https://dl.ndl.go.jp/pid/853098",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853098/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853098/images/001.jpg",
+     "thumb": "ndl/853098/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000001",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      163,
+      142,
+      2687,
+      3065
+     ]
+    },
+    {
+     "file": "ndl/853098/images/002.jpg",
+     "thumb": "ndl/853098/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000002",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      145,
+      142,
+      2703,
+      3068
+     ]
+    },
+    {
+     "file": "ndl/853098/images/003.jpg",
+     "thumb": "ndl/853098/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000003",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      169,
+      145,
+      2693,
+      3065
+     ]
+    },
+    {
+     "file": "ndl/853098/images/004.jpg",
+     "thumb": "ndl/853098/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000004",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      166,
+      148,
+      2693,
+      3065
+     ]
+    },
+    {
+     "file": "ndl/853098/images/005.jpg",
+     "thumb": "ndl/853098/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000005",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      154,
+      139,
+      2703,
+      3068
+     ]
+    },
+    {
+     "file": "ndl/853098/images/006.jpg",
+     "thumb": "ndl/853098/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000006",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      175,
+      136,
+      2690,
+      3065
+     ]
+    },
+    {
+     "file": "ndl/853098/images/007.jpg",
+     "thumb": "ndl/853098/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000007",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      175,
+      121,
+      2706,
+      3071
+     ]
+    },
+    {
+     "file": "ndl/853098/images/008.jpg",
+     "thumb": "ndl/853098/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000008",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      169,
+      118,
+      2697,
+      3062
+     ]
+    },
+    {
+     "file": "ndl/853098/images/009.jpg",
+     "thumb": "ndl/853098/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853098/R0000009",
+     "width": 3023,
+     "height": 3377,
+     "rect": [
+      193,
+      97,
+      2700,
+      3086
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 108,
+  "books": [
+   {
+    "book": "拈筆帖 (1886 年の刊本)",
+    "year": "1886",
+    "source": "https://dl.ndl.go.jp/pid/853098",
+    "holder": "国立国会図書館",
+    "count": 108,
+    "scripts": {
+     "行書": 108
+    }
+   }
+  ]
+ }
+}
